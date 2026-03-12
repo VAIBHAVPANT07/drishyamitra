@@ -92,14 +92,17 @@ npm start
 
 ### Backend `.env`
 ```
-SECRET_KEY=your-secret-key-here
+SECRET_KEY=drishyamitra2024supersecretkey
+FLASK_ENV=development
 DATABASE_URL=sqlite:///drishyamitra.db
-GROQ_API_KEY=your-groq-api-key
-GMAIL_USER=your@gmail.com
-GMAIL_APP_PASSWORD=your-app-password
-WHATSAPP_API_KEY=your-whatsapp-key
+GROQ_API_KEY=
+GMAIL_USER=
+GMAIL_APP_PASSWORD=
+WHATSAPP_API_KEY=
+WHATSAPP_API_URL=
 UPLOAD_FOLDER=data/photos
 FACE_FOLDER=data/faces
+DELIVERY_FOLDER=data/delivery_photos
 ```
 
 ### Frontend `.env.local`
